@@ -1,0 +1,66 @@
+// WBS – Integration ABAS ↔ ChannelEngine
+digraph {
+	rankdir=LR size=40
+	node0 [label="WBS – Integration ABAS ↔ ChannelEngine" fillcolor="#c8e6c9" shape=ellipse style=filled]
+	node1 [label="1. Analyse und Anforderung" fillcolor="#e1f5fe" shape=box style=filled]
+	node0 -> node1
+	node2 [label="1.1 Kick-Off-Meeting durchführen" fillcolor="#e1f5fe" shape=box style=filled]
+	node1 -> node2
+	node3 [label="1.2 Ist-Analyse durchführen" fillcolor="#e1f5fe" shape=box style=filled]
+	node1 -> node3
+	node4 [label="1.3 Risikoanalyse" fillcolor="#e1f5fe" shape=box style=filled]
+	node1 -> node4
+	node5 [label="1.4 Sollkonzept erstellen" fillcolor="#e1f5fe" shape=box style=filled]
+	node1 -> node5
+	node6 [label="1.5 Erstellung und Abnahme des Pflichtenhefts" fillcolor="#e1f5fe" shape=box style=filled]
+	node1 -> node6
+	node7 [label="2. Projektplanung und Entwurf" fillcolor="#e1f5fe" shape=box style=filled]
+	node0 -> node7
+	node8 [label="2.1 Auswahl Vorgehensmodell" fillcolor="#e1f5fe" shape=box style=filled]
+	node7 -> node8
+	node9 [label="2.2 Definition Arbeitspakete als Markdown" fillcolor="#e1f5fe" shape=box style=filled]
+	node7 -> node9
+	node10 [label="2.3 Work Breakdown Structure" fillcolor="#e1f5fe" shape=box style=filled]
+	node7 -> node10
+	node11 [label="2.4 Erstellung GANTT-Diagramm" fillcolor="#e1f5fe" shape=box style=filled]
+	node7 -> node11
+	node12 [label="2.5 Ressourcen- und Kostenplan" fillcolor="#e1f5fe" shape=box style=filled]
+	node7 -> node12
+	node13 [label="2.6 Erstellung QM-Plan" fillcolor="#e1f5fe" shape=box style=filled]
+	node7 -> node13
+	node14 [label="2.7 Erstellung Testfall-Katalog" fillcolor="#e1f5fe" shape=box style=filled]
+	node7 -> node14
+	node15 [label="3. Entwicklung und Implementierung" fillcolor="#e1f5fe" shape=box style=filled]
+	node0 -> node15
+	node16 [label="3.1 GET/POST Requests neuer Orders und Acknowledgement" fillcolor="#e1f5fe" shape=box style=filled]
+	node15 -> node16
+	node17 [label="3.2 Mapping und Import der Flussdaten in das ERP-System" fillcolor="#e1f5fe" shape=box style=filled]
+	node15 -> node17
+	node18 [label="3.3 Feedback zur Versandinformation und Sendungsverfolgung" fillcolor="#e1f5fe" shape=box style=filled]
+	node15 -> node18
+	node19 [label="3.4 Exception- und Error Handling" fillcolor="#e1f5fe" shape=box style=filled]
+	node15 -> node19
+	node20 [label="3.5 Protokollierung" fillcolor="#e1f5fe" shape=box style=filled]
+	node15 -> node20
+	node21 [label="3.6 Aufruf und Steuerung" fillcolor="#e1f5fe" shape=box style=filled]
+	node15 -> node21
+	node22 [label="3.7 Verschlüsselung" fillcolor="#e1f5fe" shape=box style=filled]
+	node15 -> node22
+	node23 [label="3.8 Code-Review und Fehlerbehebung" fillcolor="#e1f5fe" shape=box style=filled]
+	node15 -> node23
+	node24 [label="4. Abschluss" fillcolor="#e1f5fe" shape=box style=filled]
+	node0 -> node24
+	node25 [label="4.1 Erstellen QM-Bericht" fillcolor="#e1f5fe" shape=box style=filled]
+	node24 -> node25
+	node26 [label="4.2 Durchführung Soll-Ist-Vergleich" fillcolor="#e1f5fe" shape=box style=filled]
+	node24 -> node26
+	node27 [label="4.3 Projektabnahme" fillcolor="#e1f5fe" shape=box style=filled]
+	node24 -> node27
+	node28 [label="5. Anhang" fillcolor="#e1f5fe" shape=box style=filled]
+	node0 -> node28
+	node29 [label="5.1 Softwaredokumentation" fillcolor="#e1f5fe" shape=box style=filled]
+	node28 -> node29
+	{
+		rank=same
+	}
+}

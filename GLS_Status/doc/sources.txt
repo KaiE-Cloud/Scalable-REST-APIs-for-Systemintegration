@@ -1,0 +1,28 @@
+
+
+— GLS ShipIT
+
+Doc Portal         			 = https://gls-shipit.gls-group.eu/documentation/
+
+GLS ShipIT Documentation 	 = https://shipit.gls-group.eu/webservices/4_0_F3/doxygen/WS-REST-API/index.html
+
+Track and Trace V1			 = https://shipit.gls-group.eu/webservices/4_0_F3/doxygen/WS-REST-API/rest_tracking.html
+
+Webservices Requests Samples = https://gls-shipit.gls-group.eu/webservices/4_0_F3/doxygen/WS-REST-API/rest_web_service_requests_samples.html#commonRestTnT
+
+
+
+
+— Dev Portal (in development)
+
+Login Credentials
+username = kai.ederer@vcm-gruppe.de
+password = 9qqxgi8X3Lt!GP8
+
+welcome page       = https://dev-portal.gls-group.net/
+
+get started        = https://dev-portal.gls-group.net/get-started#sign-in
+
+track and trace v1 = https://dev-portal.gls-group.net/docs/ecitrackandtrace/1/overview
+
+create app         = https://dev-portal.gls-group.net/my-apps/new-app

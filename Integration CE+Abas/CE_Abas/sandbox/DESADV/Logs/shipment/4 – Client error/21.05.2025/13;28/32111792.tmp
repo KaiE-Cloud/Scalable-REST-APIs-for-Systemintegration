@@ -1,0 +1,25 @@
+< POST /api/v2/shipments?apikey=01095614b595aaaee1d0c79f9c3c104f318eca34 HTTP/1.1
+< Host: vcm.channelengine.net
+< User-Agent: python-requests/2.20.0
+< Accept-Encoding: gzip, deflate
+< Accept: */*
+< Connection: keep-alive
+< Content-Length: 486
+< Content-Type: application/json
+< 
+< {"MerchantShipmentNo": "32111792", "MerchantOrderNo": "O-28590", "Lines": [{"MerchantProductNo": "912681", "ExtraData": {"additionalProp1": null, "additionalProp2": null, "additionalProp3": null}, "Quantity": 1}], "ExtraData": {"additionalProp3": "(403)25053200+67000000"}, "TrackTraceNo": "CC452675741DE", "TrackTraceUrl": null, "ReturnTrackTraceNo": null, "Method": "DHL", "ShippedFromCountryCode": "DE", "ShippedFromStockLocationId": null, "ShipmentDate": "2025-05-21T12:00:00.168Z"}
+
+> HTTP/1.1 400 Bad Request
+> Date: Wed, 21 May 2025 11:28:24 GMT
+> Content-Type: application/json; charset=utf-8
+> Content-Length: 276
+> Connection: keep-alive
+> Strict-Transport-Security: max-age=62208000; includeSubDomains
+> X-Rate-Limit-Limit: 1m
+> X-Rate-Limit-Remaining: 685
+> X-Rate-Limit-Reset: 2025-05-21T11:29:02.4680968Z
+> X-Content-Type-Options: nosniff
+> x-azure-ref: 20250521T112824Z-15f677d574b7jn85hC1FRA2mtw00000014q000000000sdf0
+> X-Cache: CONFIG_NOCACHE
+> 
+{"StatusCode":400,"RequestId":null,"LogId":null,"Success":false,"Message":"Channel requires one shipment line per order line. Incomplete shipment line for order line ID 28395: expected quantity 2, received 1. (Parameter 'shipment')","ExceptionType":null,"ValidationErrors":{}}

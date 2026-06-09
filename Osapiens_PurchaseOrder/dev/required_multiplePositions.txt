@@ -1,0 +1,23 @@
+[
+  {
+    "purchaseOrderId": "1234",
+    "purchaseOrderDate": "2025-02-24",
+    "supplierBusinessPartnerId": "70520",
+    "itemList": [
+      {
+        "itemKey": "10",
+        "productId": "10020301",
+        "itemDescription": "Coffee unprocessed, 100% arabica",
+        "itemQuantity": 100,
+        "itemUnitCode": "PC"
+      },
+      {
+        "itemKey": "20",
+        "productId": "10010100",
+        "itemDescription": "Coffee processed, 100% arabica",
+        "itemQuantity": 10,
+        "itemUnitCode": "PPC"
+      }
+    ]
+  }
+]

@@ -1,0 +1,94 @@
+Work Breakdown Structure – Integration ABAS ↔ ChannelEngine
+
+├── 1. Analyse und Anforderung
+│   ├── 1.1 Kick-Off-Meeting durchführen
+│   │   ├── Einladung und Terminabstimmung mit Projektleiter
+│   │   ├── Agenda und Ziele des Projekts definieren
+│   │   └── Dokumentation der Ergebnisse
+│   ├── 1.2 Ist-Analyse durchführen
+│   │   ├── Analyse bestehender Prozesse in ABAS (z. B. Orderabwicklung)
+│   │   ├── Analyse bestehender Prozesse in ChannelEngine
+│   │   ├── Schnittstellenanforderungen erheben
+│   │   └── Schwachstellen, manuelle Schritte, Medienbruch beschreiben
+│   ├── 1.3 Risikoanalyse
+│   │   ├── Identifikation technischer Risiken (z. B. API-Änderungen, Verbindungsprobleme)
+│   │   ├── Bewertung (Eintrittswahrscheinlichkeit, Auswirkung)
+│   │   └── Maßnahmenplanung zur Risikominimierung
+│   ├── 1.4 Sollkonzept erstellen
+│   │   ├── Zielprozesse definieren (z. B. Orderflow, Trackingdaten)
+│   │   ├── Schnittstellenstruktur konzipieren
+│   │   └── Kommunikationsmodell (Push/Pull, Webhooks, Cronjobs) definieren
+│   └── 1.5 Erstellung und Abnahme des Pflichtenhefts
+│       ├── Technische Spezifikation der Schnittstelle
+│       ├── Datenfelder, Formate, Mapping-Tabellen
+│       ├── Zuständigkeiten und Systemverhalten
+│       └── Review und Freigabe durch Auftraggeber
+├── 2. Projektplanung und Entwurf
+│   ├── 2.1 Auswahl Vorgehensmodell
+│   │   ├── Entscheidung: z. B. Wasserfall, Scrum, Kanban
+│   │   └── Begründung und Dokumentation der Auswahl
+│   ├── 2.2 Definition Arbeitspakete
+│   │   └── Konkrete Über- sowie Unterkategorien als Markdown und Tree
+│   ├── 2.3 Erstellung GANTT-Diagramm
+│   │   ├── Zeitplanung inkl. Meilensteine
+│   │   └── Abhängigkeiten zwischen Paketen darstellen
+│   ├── 2.4 Ressourcen- und Kostenplan
+│   │   ├── Aufwandschätzung pro Paket
+│   │   ├── Interne und externe Ressourcen einplanen
+│   │   └── Budgetübersicht
+│   ├── 2.5 Erstellung QM-Plan
+│   │   ├── Definition von Qualitätskriterien
+│   │   ├── Review- und Testprozesse
+│   │   └── Tools zur Qualitätssicherung
+│   ├── 2.6 Entwurfsdokumente (ERD, UML)
+│   │   ├── ER-Diagramm für relevante Datenstrukturen
+│   │   └── UML-Diagramme für Systemverhalten (z. B. Sequenzdiagramme, Aktivitätsdiagramme)
+│   └── 2.7 Erstellung Testfall-Katalog
+│       ├── Testfälle für jede Schnittstellenfunktion definieren
+│       └── Definition von Testdaten, erwartetes Verhalten
+├── 3. Entwicklung und Implementierung
+│   ├── 3.1 Anfragen neuer Orders und Acknowledgement
+│   │   ├── Anbindung an ChannelEngine-API (GET Orders)
+│   │   └── Acknowledgement zurücksenden (z. B. Status "Received")
+│   ├── 3.2 Mapping der Parameter auf Abas
+│   │   ├── Übersetzung der Bestelldaten in ABAS-kompatibles Format
+│   │   └── Aufbau einer Mapping-Tabelle (z. B. Artikelnummern, Versandarten)
+│   ├── 3.3 Import in Abas
+│   │   ├── Erstellung der Importschnittstelle in ABAS
+│   │   ├── Validierung eingehender Daten
+│   │   └── Logging fehlgeschlagener Datensätze
+│   ├── 3.4 Feedback zur Sendungsverfolgung
+│   │   ├── Abfrage von Versanddaten in ABAS
+│   │   └── Übertragung an ChannelEngine (Trackingnummer, Carrier, Status)
+│   ├── 3.5 Exception- und Error Handling (Verbindungsebene)
+│   │   ├── Behandlung von Verbindungsabbrüchen, Timeouts
+│   │   └── Retry-Mechanismen und Fallbacks
+│   ├── 3.6 Protokollierung
+│   │   ├── Logging von Request/Response (z. B. JSON Logs)
+│   │   └── Fehlerprotokoll mit Zeitstempel und Statuscode
+│   ├── 3.7 Aufruf und Steuerung
+│   │   ├── Zeitgesteuerte Abläufe (Cronjobs) oder Event-gesteuerte Integration
+│   │   └── Statusüberwachung und Alerting
+│   ├── 3.8 Code-Review
+│   │   ├── Peer Review der entwickelten Module
+│   │   └── Dokumentation der Review-Ergebnisse
+│   ├── 3.9 Bugfixing
+│   │   ├── Identifikation und Behebung von Fehlern nach internen Tests
+│   │   └── Regressionstests durchführen
+│   └── 3.10 Programmdokumentation
+│       ├── Technische Dokumentation (Schnittstellenbeschreibung, Konfiguration)
+│       └── Beschreibung des Deployments und Betriebs
+└── 4. Abschluss
+    ├── 4.1 Erstellen QM-Bericht
+    │   ├── Soll-Ist-Vergleich der Qualitätsziele
+    │   └── Erkenntnisse aus Tests, Reviews und Fehleranalysen
+    ├── 4.2 Durchführung Soll-Ist-Vergleich
+    │   ├── Gegenüberstellung von Anforderungen vs. tatsächlicher Umsetzung
+    │   └── Analyse der Abweichungen nach Kosten, Zeit, Funktion, Qualität
+    ├── 4.3 Projektdokumentation
+    │   ├── Zusammenfassung aller Dokumente (Pflichtenheft, Quellcode, Testfälle, Benutzerhandbuch)
+    │   └── Ablage im zentralen Projektarchiv
+    └── 4.4 Projektabnahme
+        ├── Präsentation der Ergebnisse
+        ├── Test durch Stakeholder (Projektleiter)
+        └── Abnahmeprotokoll mit Unterschriften

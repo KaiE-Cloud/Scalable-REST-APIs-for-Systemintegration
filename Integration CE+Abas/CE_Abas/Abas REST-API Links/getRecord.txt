@@ -1,0 +1,189 @@
+_Read a database record
+https://91.112.198.60/mw/swagger-ui/index.html#/Database%20Objects/getRecord
+
+_Code 200 Response Body
+{
+  "meta": {
+    "contentType": "string"
+  },
+  "content": {
+    "data": {
+      "meta": {
+        "sourceType": "QUERY",
+        "objectType": "string",
+        "client": "string",
+        "schemaVersion": "string",
+        "group": "string",
+        "objectGroup": "string",
+        "id": "string",
+        "identNumber": "string",
+        "version": "string",
+        "lastModified": "2025-01-26T12:38:28.721Z",
+        "tag": "string",
+        "filingVersion": "string",
+        "rowCount": 0,
+        "tableOffset": 0,
+        "tableLimit": 0,
+        "link": {
+          "description": "string",
+          "rel": "string",
+          "href": "string",
+          "objectType": "string"
+        },
+        "keywords": [
+          "string"
+        ],
+        "score": 0
+      },
+      "links": [
+        {
+          "description": "string",
+          "rel": "string",
+          "href": "string",
+          "objectType": "string"
+        }
+      ],
+      "head": {
+        "fields": [
+          {
+            "text": "string",
+            "value": {},
+            "links": [
+              {
+                "description": "string",
+                "rel": "string",
+                "href": "string",
+                "objectType": "string"
+              }
+            ],
+            "mandatory": true,
+            "readOnly": true,
+            "accessible": true,
+            "truncated": true,
+            "name": "string"
+          }
+        ]
+      },
+      "table": [
+        {
+          "fields": [
+            {
+              "text": "string",
+              "value": {},
+              "links": [
+                {
+                  "description": "string",
+                  "rel": "string",
+                  "href": "string",
+                  "objectType": "string"
+                }
+              ],
+              "mandatory": true,
+              "readOnly": true,
+              "accessible": true,
+              "truncated": true,
+              "name": "string"
+            }
+          ],
+          "links": [
+            {
+              "description": "string",
+              "rel": "string",
+              "href": "string",
+              "objectType": "string"
+            }
+          ],
+          "editId": "string",
+          "number": 0,
+          "status": "CREATED"
+        }
+      ],
+      "abasErpError": {
+        "category": "MISSING_OBJECT",
+        "error": {
+          "text": [
+            "string"
+          ],
+          "type": "STATUS",
+          "subType": "STATUS",
+          "erpNumber": 0,
+          "_type": "string",
+          "fieldNames": [
+            "string"
+          ],
+          "rowSpec": "string",
+          "value": "string"
+        },
+        "details": [
+          {
+            "text": [
+              "string"
+            ],
+            "type": "STATUS",
+            "subType": "STATUS",
+            "erpNumber": 0,
+            "_type": "string",
+            "fieldNames": [
+              "string"
+            ],
+            "rowSpec": "string",
+            "value": "string"
+          },
+          {
+            "text": [
+              "string"
+            ],
+            "type": "STATUS",
+            "subType": "STATUS",
+            "erpNumber": 0,
+            "_type": "string",
+            "fieldNames": [
+              "string"
+            ],
+            "rowSpec": "string",
+            "value": "string",
+            "progressType": "START",
+            "level": 0,
+            "title": "string"
+          }
+        ],
+        "errorCode": "MISSING_WORKINGSET",
+        "partialSuccess": true
+      }
+    },
+    "messages": [
+      {
+        "text": [
+          "string"
+        ],
+        "type": "STATUS",
+        "subType": "STATUS",
+        "erpNumber": 0,
+        "_type": "string",
+        "fieldNames": [
+          "string"
+        ],
+        "rowSpec": "string",
+        "value": "string"
+      },
+      {
+        "text": [
+          "string"
+        ],
+        "type": "STATUS",
+        "subType": "STATUS",
+        "erpNumber": 0,
+        "_type": "string",
+        "fieldNames": [
+          "string"
+        ],
+        "rowSpec": "string",
+        "value": "string",
+        "progressType": "START",
+        "level": 0,
+        "title": "string"
+      }
+    ]
+  },
+  "protocolVersion": "string"
+}

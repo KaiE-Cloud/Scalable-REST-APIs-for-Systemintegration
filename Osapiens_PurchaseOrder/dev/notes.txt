@@ -1,0 +1,19 @@
+<Response [200]>
+[{'errorCode': 104, 'message': 'Business partner vcm-morgenthaler~70275 does not exist.', 'operationResult': None, 'referenceId': '20000869', 'requestItemIndex': 0, 'statusCode': 'error'}]
+
+Update Order:
+Der Eintrag wird überschrieben, nicht aktualisiert!
+Keine GET-Methode vorhanden, um Einträge der Lieferungen auf 'osapiens HUB EUDR' abzurufen.
+
+Payload:
+Head      – purchaseOrderId, purchaseOrderDate, supplierBusinessPartnerId
+Positions – itemKey, productId, itemDescription, itemQuantity, itemUnitCode
+
+Protokollierung:
+Clientseitige Fehler werden in Range 2xx mit Schlüsselwert 'errorCode' unterschieden
+
+
+
+
+Update:
+Die Bestellungen aus der Schnittstelle müssen EUDR relevant gekennzeichnet sein

@@ -1,0 +1,9 @@
+
+
+Fernbedienung / Laserpointer als Hilfsmittel bedienen
+
+
+Ausarbeitung:
+- Auftragsziel
+- Sollzustand
+- Code Review und Soll-Ist-Vergleich

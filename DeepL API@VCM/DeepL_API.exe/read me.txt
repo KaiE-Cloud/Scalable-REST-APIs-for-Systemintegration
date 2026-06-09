@@ -1,0 +1,20 @@
+
+
+
+
+ - Dateien zum übersetzen als .xlsx Format in Unterordner 'inputs.xlsx' ablegen. Übersetzungen landen in Unterordner 'translations.csv' als .csv Format
+ 
+ - Relevante Excel Sheets präventiv ! vor dem Durchlauf ! schließen. Falls nicht, kommt im Terminal der Hinweis
+ 
+ - Im Anschluss der Übersetzung kann der Ordner 'logs' Einblick auf Fehlercodes- und Meldungen der Anfragen an DeepL ermöglichen. Im Terminal folgt der Hinweis
+
+
+
+
+ Logik:
+
+ - Das erste Worksheet wird behandelt (index 0), unabhängig der Benennung (Tabelle 1)
+
+ - Die Kopfzeile wird übersprungen
+
+ - Differenzierungslogik des Zellinhaltes: None (leer) und Zahlen (ausschließlich Dezimal) werden übersprungen

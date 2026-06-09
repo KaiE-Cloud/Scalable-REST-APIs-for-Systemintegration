@@ -1,0 +1,16 @@
+[
+  {
+    "purchaseOrderId": "123",	## OrderID (Bestellnummer aus Abas - 8 stellig beginnend mit 2)
+    "purchaseOrderDate": "2025-02-24",	## Zeitstempel = Einkauf beim Lieferant
+    "supplierBusinessPartnerId": "70520",	## HändlerID (siehe 'Geschäftspartner' in Due Diligence)
+    "itemList": [	## Produkt- bzw. Artikelpositionen
+      {
+        "itemKey": "10",	## ID der Bestellposition   ! nicht aus VCM (unique_identifier=none)
+        "productId": "10020301",	## MPN
+        "itemDescription": "Coffee unprocessed, 100% arabica",	## Produkt- bzw. Artikelbeschreibung aus TB
+        "itemQuantity": 100,	## Bestellmenge
+        "itemUnitCode": "PC"	## Die Basismaßeinheit des Produkts in Bezug auf das Feld 'itemQuantity'
+      }
+    ]
+  }
+]

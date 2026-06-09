@@ -1,0 +1,21 @@
+< POST /data/integration/vcm-morgenthaler/supplier-os-client/api_v1_purchaseorders HTTP/1.1
+< Host: preprod.osapiens.cloud
+< User-Agent: python-requests/2.32.4
+< Accept-Encoding: gzip, deflate
+< Accept: */*
+< Connection: keep-alive
+< Authorization: Basic b24uYXBpLXNwWHoyTjJmOlF0QU1ZTEZrd0xhNg==
+< Content-Length: 3540
+< Content-Type: application/json
+< 
+< [{"purchaseOrderId": "20000919", "purchaseOrderDate": "2025-06-05", "supplierBusinessPartnerId": "70522", "itemList": [{"itemKey": "1", "productId": "921308", "itemDescription": "2-fach Schrank Malivo Dreht\u0081ren", "itemQuantity": 50, "itemUnitCode": "PC"}, {"itemKey": "2", "productId": "921309", "itemDescription": "2-fach Schrank Malivo Dreht\u0081ren", "itemQuantity": 50, "itemUnitCode": "PC"}, {"itemKey": "3", "productId": "921310", "itemDescription": "3-fach Schrank Malivo Dreht\u0081ren", "itemQuantity": 50, "itemUnitCode": "PC"}, {"itemKey": "4", "productId": "921311", "itemDescription": "3-fach Schrank Malivo Dreht\u0081ren", "itemQuantity": 50, "itemUnitCode": "PC"}, {"itemKey": "5", "productId": "921312", "itemDescription": "5-fach Schrank Malivo Dreht\u0081ren", "itemQuantity": 60, "itemUnitCode": "PC"}, {"itemKey": "6", "productId": "921313", "itemDescription": "5-fach Schrank Malivo Dreht\u0081ren", "itemQuantity": 60, "itemUnitCode": "PC"}, {"itemKey": "7", "productId": "921314", "itemDescription": "5-fach Schrank Malivo Dreht\u0081ren", "itemQuantity": 60, "itemUnitCode": "PC"}, {"itemKey": "8", "productId": "921315", "itemDescription": "5-fach Schrank Malivo Dreht\u0081ren", "itemQuantity": 60, "itemUnitCode": "PC"}, {"itemKey": "9", "productId": "921316", "itemDescription": "2-fach Schrank Malivo Schiebet\u0081r", "itemQuantity": 50, "itemUnitCode": "PC"}, {"itemKey": "10", "productId": "921317", "itemDescription": "2-fach Schrank Malivo Schiebet\u0081r", "itemQuantity": 50, "itemUnitCode": "PC"}, {"itemKey": "11", "productId": "921318", "itemDescription": "3-fach Schrank Malivo Schiebet\u0081r", "itemQuantity": 50, "itemUnitCode": "PC"}, {"itemKey": "12", "productId": "921319", "itemDescription": "3-fach Schrank Malivo Schiebet\u0081r", "itemQuantity": 50, "itemUnitCode": "PC"}, {"itemKey": "13", "productId": "921320", "itemDescription": "5-fach Schrank Malivo Schiebet\u0081r", "itemQuantity": 50, "itemUnitCode": "PC"}, {"itemKey": "14", "productId": "921321", "itemDescription": "5-fach Schrank Malivo Schiebet\u0081r", "itemQuantity": 50, "itemUnitCode": "PC"}, {"itemKey": "15", "productId": "921322", "itemDescription": "5-fach Schrank Malivo Schiebet\u0081r", "itemQuantity": 50, "itemUnitCode": "PC"}, {"itemKey": "16", "productId": "921323", "itemDescription": "5-fach Schrank Malivo Schiebet\u0081r", "itemQuantity": 50, "itemUnitCode": "PC"}, {"itemKey": "17", "productId": "921324", "itemDescription": "2er Set Fachb\u0094den Malivo Wei\u00e1/An", "itemQuantity": 50, "itemUnitCode": "PC"}, {"itemKey": "18", "productId": "921325", "itemDescription": "2er Set Fachb\u0094den Malivo Anthraz", "itemQuantity": 50, "itemUnitCode": "PC"}, {"itemKey": "19", "productId": "921326", "itemDescription": "4er Set Fachb\u0094den Malivo Wei\u00e1/An", "itemQuantity": 50, "itemUnitCode": "PC"}, {"itemKey": "20", "productId": "921327", "itemDescription": "4er Set Fachb\u0094den Malivo Anthraz", "itemQuantity": 50, "itemUnitCode": "PC"}, {"itemKey": "21", "productId": "919963", "itemDescription": "Standvitrine Floka XL Schwarz /", "itemQuantity": 80, "itemUnitCode": "PC"}, {"itemKey": "22", "productId": "920007", "itemDescription": "Standvitrine Floka XL Schwarz /", "itemQuantity": 80, "itemUnitCode": "PC"}, {"itemKey": "23", "productId": "919897", "itemDescription": "Nachttisch Flokas M Schwarz", "itemQuantity": 80, "itemUnitCode": "PC"}, {"itemKey": "24", "productId": "919956", "itemDescription": "Standvitrine Floka M Wei\u00e1", "itemQuantity": 80, "itemUnitCode": "PC"}]}]
+
+> HTTP/1.1 200 
+> content-encoding: gzip
+> access-control-allow-origin: *
+> content-type: application/json;charset=UTF-8
+> transfer-encoding: chunked
+> date: Mon, 07 Jul 2025 05:39:37 GMT
+> x-ts-server-id: data-osapiens-demo-L12-4
+> 
+[{"referenceId":"20000919","requestItemIndex":0,"statusCode":"error","errorCode":104,"operationResult":null,"message":"Business partner vcm-morgenthaler~70522 does not exist."}]

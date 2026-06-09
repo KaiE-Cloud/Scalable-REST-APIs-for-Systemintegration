@@ -1,0 +1,54 @@
+LGN|1|||3.33|||-|||
+SET|1|charset|EKS|
+SET|1|echomode|1|
+SET|1|updatemode|batch|
+SET|1|lockbehavior|wait:15|
+SET|1|fopmode|1|
+SET|1|STOREROWMODE|DELNONE|
+EDI|1|NEW|23:0||||
+SFV|1|0|ytkopfstatus|neu|
+SFV|1|0|such|MetroMarketNL|
+SFV|1|0|ytodtbid|47689282-a952-490d-b945-0dda269ecee3|
+SFV|1|0|ytodchannelid|O-40193|
+SFV|1|0|ytodchannelno|29079|
+SFV|1|0|ytodchannelsign|MetroNL|
+SFV|1|0|ytoddatecreated|2025-06-29T23:15:33.4045525+00:00|
+SFV|1|0|ytodorderdate|2025-06-29T23:06:53+00:00|
+SFV|1|0|yrodtotalamount|410.92|
+SFV|1|0|ytpmtype|ideal |
+SFV|1|0|ytpmtransactionid||
+SFV|1|0|yrsmprice|0.0|
+SFV|1|0|ytsenameextension|M Adam|
+SFV|1|0|ytsetitle||
+SFV|1|0|ytsefirstname|Mounir|
+SFV|1|0|ytselastname|Alkhatib|
+SFV|1|0|ytsename|Mounir Alkhatib|
+SFV|1|0|ytsestreetno|Carmenplein 4|
+SFV|1|0|ytsezip|2402ST|
+SFV|1|0|ytsecity|Alphen aan den Rijn|
+SFV|1|0|ytsecountry|NL|
+SFV|1|0|ytsestreetexten||
+SFV|1|0|ytsephoneprivate|+31629012831|
+SFV|1|0|ytseemail|6609e6f22c4f978@b.metro-marketplace.eu|
+SFV|1|0|ytshnameextension|M Adam|
+SFV|1|0|ytshtitle||
+SFV|1|0|ytshfirstname|Mounir|
+SFV|1|0|ytshlastname|Alkhatib|
+SFV|1|0|ytshname|Mounir Alkhatib|
+SFV|1|0|ytshstreetno|Carmenplein 4|
+SFV|1|0|ytshzip|2402ST|
+SFV|1|0|ytshcity|Alphen aan den Rijn|
+SFV|1|0|ytshcountry|NL|
+SFV|1|0|ytshstreetexten||
+SFV|1|0|yioditemcount|1|
+RIN|1||
+SFV|1|#|yttltsku|915209||1|
+SFV|1|#|yttltean|4051814384950||1|
+SFV|1|#|yttltchannelsku|31584||1|
+SFV|1|#|yttlttbid|31584||1|
+SFV|1|#|ytrltitemprice|410.92||1|
+SFV|1|#|ytiltquantity|1||1|
+SFV|1|#|yttltbillingtext|VCM 4-delige wastafel badmeubelset wastafel Lendas L lade (honing eik|80)||1|
+COM|1|
+GTS|1|REF|
+END|

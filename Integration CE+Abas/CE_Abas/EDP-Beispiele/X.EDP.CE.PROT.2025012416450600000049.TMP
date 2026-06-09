@@ -1,0 +1,110 @@
+S|0|3|VERSION|2797|
+ACK|1|Logon erfolgreich|
+ACK|1|Option ge‰ndert|
+ACK|1|Option geÑndert|
+S|0|SET\|1\|updatemode\|batch\||ECHO||
+ACK|1|Option geÑndert|
+S|0|SET\|1\|lockbehavior\|wait:15\||ECHO||
+ACK|1|Option geÑndert|
+S|0|SET\|1\|fopmode\|1\||ECHO||
+ACK|1|Option geÑndert|
+S|0|SET\|1\|STOREROWMODE\|DELNONE\||ECHO||
+ACK|1|Option geÑndert|
+S|0|EDI\|1\|NEW\|23:0\|\|\|\||ECHO||
+ACK|1|Objekt ist zur Bearbeitung geladen|
+S|0|SFV\|1\|0\|ytkopfstatus\|neu\||ECHO||
+ACK|1|Feld wurde geÑndert|
+S|0|SFV\|1\|0\|such\|Brico.be\||ECHO||
+ACK|1|Feld wurde geÑndert|
+S|0|SFV\|1\|0\|ytodtbid\|250446494-A\||ECHO||
+ACK|1|Feld wurde geÑndert|
+S|0|SFV\|1\|0\|ytodchannelid\|O-21411\||ECHO||
+ACK|1|Feld wurde geÑndert|
+S|0|SFV\|1\|0\|ytodchannelno\|18961\||ECHO||
+ACK|1|Feld wurde geÑndert|
+S|0|SFV\|1\|0\|ytodchannelsign\|Brico.be\||ECHO||
+ACK|1|Feld wurde geÑndert|
+S|0|SFV\|1\|0\|ytoddatecreated\|2025-01-24T16:24:12+01:00\||ECHO||
+ACK|1|Feld wurde geÑndert|
+S|0|SFV\|1\|0\|ytodorderdate\|2025-01-24T16:38:11.2952712+01:00\||ECHO||
+ACK|1|Feld wurde geÑndert|
+S|0|SFV\|1\|0\|yrodtotalamount\|82.9\||ECHO||
+ACK|1|Feld wurde geÑndert|
+S|0|SFV\|1\|0\|ytpmtype\|\||ECHO||
+ACK|1|Feld wurde geÑndert|
+S|0|SFV\|1\|0\|ytpmtransactionid\|\||ECHO||
+ACK|1|Feld wurde geÑndert|
+S|0|SFV\|1\|0\|yrsmprice\|0\||ECHO||
+ACK|1|Feld wurde geÑndert|
+S|0|SFV\|1\|0\|ytsenameextension\|destra nv\||ECHO||
+ACK|1|Feld wurde geÑndert|
+S|0|SFV\|1\|0\|ytsefirstname\|jan\||ECHO||
+ACK|1|Feld wurde geÑndert|
+S|0|SFV\|1\|0\|ytselastname\|de schutter\||ECHO||
+ACK|1|Feld wurde geÑndert|
+S|0|SFV\|1\|0\|ytsename\|jan de schutter\||ECHO||
+ACK|1|Feld wurde geÑndert|
+S|0|SFV\|1\|0\|ytsestreetno\|kloosterstraat 99\||ECHO||
+ACK|1|Feld wurde geÑndert|
+S|0|SFV\|1\|0\|ytsezip\|2180\||ECHO||
+ACK|1|Feld wurde geÑndert|
+S|0|SFV\|1\|0\|ytsecity\|Ekeren\||ECHO||
+ACK|1|Feld wurde geÑndert|
+S|0|SFV\|1\|0\|ytsecountry\|BE\||ECHO||
+ACK|1|Feld wurde geÑndert|
+S|0|SFV\|1\|0\|ytsestreetexten\|\||ECHO||
+ACK|1|Feld wurde geÑndert|
+S|0|SFV\|1\|0\|ytsephoneprivate\|0496251881\||ECHO||
+ACK|1|Feld wurde geÑndert|
+S|0|SFV\|1\|0\|ytseemail\|rdexj2sb00i.iyp90unmx@notification.mirakl.net\||ECHO||
+ACK|1|Feld wurde geÑndert|
+S|0|SFV\|1\|0\|ytshtitle\|\||ECHO||
+ACK|1|Feld wurde geÑndert|
+S|0|SFV\|1\|0\|ytshnameextension\|destra nv\||ECHO||
+ACK|1|Feld wurde geÑndert|
+S|0|SFV\|1\|0\|ytshfirstname\|jan\||ECHO||
+ACK|1|Feld wurde geÑndert|
+S|0|SFV\|1\|0\|ytshlastname\|de schutter\||ECHO||
+ACK|1|Feld wurde geÑndert|
+S|0|SFV\|1\|0\|ytshname\|jan de schutter\||ECHO||
+ACK|1|Feld wurde geÑndert|
+S|0|SFV\|1\|0\|ytshstreetno\|kloosterstraat 99\||ECHO||
+ACK|1|Feld wurde geÑndert|
+S|0|SFV\|1\|0\|ytshzip\|2180\||ECHO||
+ACK|1|Feld wurde geÑndert|
+S|0|SFV\|1\|0\|ytshcity\|Ekeren\||ECHO||
+ACK|1|Feld wurde geÑndert|
+S|0|SFV\|1\|0\|ytshcountry\|BE\||ECHO||
+ACK|1|Feld wurde geÑndert|
+S|0|SFV\|1\|0\|ytshstreetexten\|\||ECHO||
+ACK|1|Feld wurde geÑndert|
+S|0|SFV\|1\|0\|ytsetitle\|\||ECHO||
+ACK|1|Feld wurde geÑndert|
+S|0|SFV\|1\|0\|ytshtitle\|\||ECHO||
+ACK|1|Feld wurde geÑndert|
+S|0|RIN\|1\|\||ECHO||
+ACK|1|Zeile wurde eingefÅgt|
+S|0|SFV\|1\|#\|yttltsku\|917465\|\|1\||ECHO||
+ACK|1|Feld wurde geÑndert|
+S|0|SFV\|1\|#\|yttltean\|4051814409394\|\|1\||ECHO||
+ACK|1|Feld wurde geÑndert|
+S|0|SFV\|1\|#\|yttltchannelsku\|250446494-A-1\|\|1\||ECHO||
+ACK|1|Feld wurde geÑndert|
+S|0|SFV\|1\|#\|yttlttbid\|250446494-A-1\|\|1\||ECHO||
+ACK|1|Feld wurde geÑndert|
+S|0|SFV\|1\|#\|ytrltitemprice\|82.9\|\|1\||ECHO||
+ACK|1|Feld wurde geÑndert|
+S|0|SFV\|1\|#\|ytiltquantity\|1\|\|1\||ECHO||
+ACK|1|Feld wurde geÑndert|
+S|0|SFV\|1\|#\|yttltbillingtext\|VCM - Badkamermeubels hoge kast - Zalo\|\|1\||ECHO||
+ACK|1|Feld wurde geÑndert|
+S|0|SFV\|1\|0\|yioditemcount\|1\||ECHO||
+ACK|1|Feld wurde geÑndert|
+S|0|COM\|1\||ECHO||
+ACK|1|Daten erfolgreich gespeichert|
+S|0|GTS\|1\|REF\||ECHO||
+BOD|1|1||
+D|1|REF|(23099,23,0)|
+EOD|1|1|1|1|
+S|0|END\||ECHO||
+END|0|Ende durch Client angefordert|0|

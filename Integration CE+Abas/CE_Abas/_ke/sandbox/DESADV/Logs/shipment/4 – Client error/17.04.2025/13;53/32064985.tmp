@@ -1,0 +1,25 @@
+< POST /api/v2/shipments?apikey=d56b0fd1365dd286cdd23a9e7e00da1610476a2e HTTP/1.1
+< Host: vcm-dev.channelengine.net
+< User-Agent: python-requests/2.32.3
+< Accept-Encoding: gzip, deflate
+< Accept: */*
+< Connection: keep-alive
+< Content-Length: 486
+< Content-Type: application/json
+< 
+< {"MerchantShipmentNo": "32064985", "MerchantOrderNo": "O-26005", "Lines": [{"MerchantProductNo": "917965", "ExtraData": {"additionalProp1": null, "additionalProp2": null, "additionalProp3": null}, "Quantity": 1}], "ExtraData": {"additionalProp3": "(403)72418151+67000000"}, "TrackTraceNo": "CC402426741DE", "TrackTraceUrl": null, "ReturnTrackTraceNo": null, "Method": "DHL", "ShippedFromCountryCode": "DE", "ShippedFromStockLocationId": null, "ShipmentDate": "2025-03-24T12:00:00.168Z"}
+
+> HTTP/1.1 409 Conflict
+> Date: Thu, 17 Apr 2025 11:54:14 GMT
+> Content-Type: application/json; charset=utf-8
+> Content-Length: 183
+> Connection: keep-alive
+> Strict-Transport-Security: max-age=62208000; includeSubDomains
+> X-Rate-Limit-Limit: 1m
+> X-Rate-Limit-Remaining: 685
+> X-Rate-Limit-Reset: 2025-04-17T11:54:50.6685114Z
+> X-Content-Type-Options: nosniff
+> x-azure-ref: 20250417T115414Z-166cb9f8f5469ntthC1FRA38gg0000000b8g00000000mk28
+> X-Cache: CONFIG_NOCACHE
+> 
+{"StatusCode":409,"RequestId":null,"LogId":null,"Success":false,"Message":"A shipment with the specified reference 32064985 already exists","ExceptionType":null,"ValidationErrors":{}}

@@ -1,0 +1,25 @@
+< POST /api/v2/orders/acknowledge?apikey=d56b0fd1365dd286cdd23a9e7e00da1610476a2e HTTP/1.1
+< Host: vcm-dev.channelengine.net
+< User-Agent: python-requests/2.32.3
+< Accept-Encoding: gzip, deflate
+< Accept: */*
+< Connection: keep-alive
+< Content-Length: 47
+< Content-Type: application/json
+< 
+< {"MerchantOrderNo": "O-40036", "OrderId": 1844}
+
+> HTTP/1.1 409 Conflict
+> Date: Wed, 11 Jun 2025 09:01:46 GMT
+> Content-Type: application/json; charset=utf-8
+> Content-Length: 180
+> Connection: keep-alive
+> Strict-Transport-Security: max-age=62208000; includeSubDomains
+> X-Rate-Limit-Limit: 1m
+> X-Rate-Limit-Remaining: 489
+> X-Rate-Limit-Reset: 2025-06-11T09:02:34.2870358Z
+> X-Content-Type-Options: nosniff
+> x-azure-ref: 20250611T090146Z-r15867d556br4dh5hC1FRAasks00000002f000000000ehyb
+> X-Cache: CONFIG_NOCACHE
+> 
+{"StatusCode":409,"RequestId":null,"LogId":null,"Success":false,"Message":"An order with the specified reference O-40036 already exists","ExceptionType":null,"ValidationErrors":{}}

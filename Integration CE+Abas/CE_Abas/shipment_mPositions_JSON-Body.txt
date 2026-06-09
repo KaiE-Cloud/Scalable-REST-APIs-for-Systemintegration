@@ -1,0 +1,28 @@
+		    query = {
+       			    	"MerchantShipmentNo": head.split(';')[1],
+                                "MerchantOrderNo": head.split(';')[2],
+                                "Lines": [
+                                    {
+                                        "MerchantProductNo": orderPosition[y][0].split(';')[1],
+                                        "ExtraData": {
+                                            "additionalProp1": None,
+                                            "additionalProp2": None,
+                                            "additionalProp3": None
+                                        },
+                                        "Quantity": orderPosition[y][0].split(';')[2]
+                                    }
+                                    # request multiple lines
+                                ],
+                                "ExtraData": {
+                                    #"additionalProp1": None,
+                                    #"additionalProp2": None,
+                                    "additionalProp3": head.split(';')[5]
+                                },
+                                "TrackTraceNo": head.split(';')[6],
+                                "TrackTraceUrl": None,
+                                "ReturnTrackTraceNo": None,
+                                "Method": head.split(';')[9],
+                                "ShippedFromCountryCode": "DE",
+                                "ShippedFromStockLocationId": None,
+                                "ShipmentDate": shipmentDate
+                            }

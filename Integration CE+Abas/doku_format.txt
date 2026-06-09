@@ -1,0 +1,2 @@
+Seitenrand: 3cm
+Zeilenabstand: 1,5cm

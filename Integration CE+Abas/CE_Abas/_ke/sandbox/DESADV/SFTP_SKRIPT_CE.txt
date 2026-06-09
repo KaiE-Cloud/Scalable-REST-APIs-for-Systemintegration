@@ -1,0 +1,10 @@
+open sftp://vcm:RzlsS1ntagpUfP6PlAha@ce.vcm.clients.euphoria.group/ -hostkey="ssh-ed25519 255 Te4FpqurogQQn3fDA7BwKPzmnLO8C+Ijyzhc4StG24M"
+
+cd //channelengine/push/shipments
+put \\abas\erp\owsync\CHANNELENGINE\DESADV\*.csv
+
+exit
+
+# Das Skript ausführen, unter Verwendung eines Befehls wie:
+# "C:\Program Files (x86)\WinSCP\WinSCP.exe" /log="\\abas\erp\owsync\CHANNELENGINE\DESADV\SFTP_SKRIPT_CE.log" /ini=nul /script="\\abas\erp\owsync\CHANNELENGINE\DESADV\SFTP_SKRIPT_CE.txt"
+

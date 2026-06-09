@@ -1,0 +1,16 @@
+Warum wird ABAS vermehrt in der Bauindustrie eingesetzt?
+Die Bauindustrie ist oft wenig standardisiert. ABAS ist flexibel (modular), individualisierbar und besonders auf mittelständige Unternehmensgrößen ausgerichtet.
+Für größere Unternehmen ist SAP das vorherrschende System.
+
+
+Typische Funktionsbereiche von ABAS-ERP bei VCM:
+
+Materialwirtschaft (Beschaffung, Lagerhaltung, Disposition), Logistik
+Einkauf, Bedarfsermittlung
+Finanz- und Rechnungswesen
+Personalwirtschaft
+Verkauf und Marketing
+Stammdatenverwaltung
+Stückliste
+Produktdatenmanagement
+Dokumentenmanagement

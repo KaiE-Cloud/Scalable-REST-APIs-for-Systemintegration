@@ -1,0 +1,16 @@
+ChannelEngine ist eine Softwareplattform, die es Unternehmen ermöglicht, ihre Produkte zentral über viele verschiedene Online-Marktplätze zu verkaufen. 
+Sie dient als Schnittstelle zwischen dem eigenen Webshop, ERP- oder PIM-System und Marktplätzen wie Amazon, eBay, Otto, Zalando oder Bol.com. 
+Produktdaten, Lagerbestände, Preise und Bestellungen werden automatisch synchronisiert, sodass Händler nicht jeden Marktplatz einzeln verwalten müssen. 
+ChannelEngine übernimmt unter anderem die automatische Listung von Produkten, 
+den Abgleich von Lagerbeständen in Echtzeit sowie den Rückfluss von Bestellungen und Versandinformationen in das eigene System. 
+Dadurch sparen Unternehmen Zeit, reduzieren Fehlerquellen und können ihre Verkaufsreichweite effizient auf nationalen und internationalen Märkten ausweiten.
+
+
+| Funktion                            | Beschreibung                                                           |
+| ----------------------------------- | ---------------------------------------------------------------------- |
+| ✅ **Produktdaten-Synchronisierung** | Produkte aus ERP oder Shop automatisch auf Marktplätze übertragen      |
+| ✅ **Bestandsabgleich**              | Automatischer Abgleich von Lagerbeständen auf allen Kanälen            |
+| ✅ **Preismanagement**               | Marktplatzspezifische Preisregeln und Dynamik möglich                  |
+| ✅ **Auftragsimport**                | Aufträge aus Marktplätzen landen automatisch im Shop oder ERP          |
+| ✅ **Versand-Updates**               | Versandstatus und Trackingnummern werden an Marktplätze zurückgemeldet |
+| ✅ **Retourenabwicklung**            | Zentrale Bearbeitung von Rücksendungen über ChannelEngine              |

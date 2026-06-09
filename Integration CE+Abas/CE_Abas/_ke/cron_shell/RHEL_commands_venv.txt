@@ -1,0 +1,93 @@
+
+
+
+
+Python libraries on RHEL (Red Hat Enterprise Linux) follow a process similar to other Linux distributions, but with commands tailored to RHEL’s package manager (dnf or yum).
+
+
+List of dependencies for shipment:
+
+os
+sys
+csv
+time
+shutil
+requests
+configparser
+pathlib
+python-crontab (optional)
+datetime
+requests_toolbelt
+smtplib
+email
+
+
+
+
+All commands are in Bash.
+
+
+1. Ensure Python and pip are installed
+
+Check Python Version:
+
+   python3 --Version
+
+Check pip Version:
+
+   pip3 --Version
+
+
+1.1 Install Python and pip (if not installed)
+
+If Python or pip isn't installed, you can install them using the dnf package manager (or yum if you're using an older version of RHEL).
+
+Install Python3:
+
+   sudo dnf install python3
+
+Install pip3 (if not already installed):
+
+   sudo dnf install python3-pip
+
+
+1.2 Install a Python library using pip
+
+Once you have pip3 installed, you can install Python libraries with the following command:
+
+   pip3 install <library_name>
+
+For example, to install the requests library:
+
+   pip3 install requests
+
+
+
+
+2. (Optional) Create a Python Virtual Environment
+
+It’s recommended to use a virtual environment to isolate your project’s dependencies and avoid conflicts with system-wide packages.
+Here's how to create and use a virtual Environment.
+
+Install the virtualenv package (if not already installed):
+
+   pip3 install virtualenv
+
+Create a new virtual environment:
+
+   python3 -m venv myenv
+
+Activate the virtual environment:
+
+   source myenv/bin/activate
+
+Once activated, you can install libraries just like you would normally:
+
+   pip install <library_name>
+
+To deactivate the virtual environment when done, simply run:
+
+   deactivate
+
+
+

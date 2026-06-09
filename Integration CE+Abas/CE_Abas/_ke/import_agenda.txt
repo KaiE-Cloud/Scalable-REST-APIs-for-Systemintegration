@@ -1,0 +1,18 @@
+- config read / write: errorhandling - evaluation
+
+
+- edit config - check
+- add cc in smtp - check
+- categorize logs in folders with date -> time - check
+- sort Logs-folder in new/acknowledgement/shipment - check
+- directories into config - check
+
+- cross-platform pathing in syntax
+- activate/deactivate smtp
+- scan quellcode for linux (paths and unicode @ reading csvs)
+- linux is case-sentitive: .csv -> .CSV
+- check all continues for sys.exits instead. code has to terminate
+
+- sourcecode: cleaning / optimization
+- automate possible processes in directories (especially automation of EDP extracts)
+- implement all relevant changes from feedback

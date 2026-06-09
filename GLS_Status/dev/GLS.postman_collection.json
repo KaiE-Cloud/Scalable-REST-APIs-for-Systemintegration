@@ -1,0 +1,81 @@
+{
+	"info": {
+		"_postman_id": "53b927ea-c732-4356-a7f6-d2b2a3222603",
+		"name": "GLS",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "39900299"
+	},
+	"item": [
+		{
+			"name": "gls_track_and_trace_v1",
+			"protocolProfileBehavior": {
+				"disabledSystemHeaders": {
+					"accept": true,
+					"content-type": true
+				}
+			},
+			"request": {
+				"auth": {
+					"type": "basic",
+					"basic": [
+						{
+							"key": "password",
+							"value": "Tp4CenQYFTgGKkethhZI",
+							"type": "string"
+						},
+						{
+							"key": "username",
+							"value": "2760333079",
+							"type": "string"
+						}
+					]
+				},
+				"method": "POST",
+				"header": [
+					{
+						"key": "Accept",
+						"value": "application/glsVersion1+json, application/json",
+						"type": "text"
+					},
+					{
+						"key": "Content-Type",
+						"value": "application/glsVersion1+json",
+						"type": "text"
+					},
+					{
+						"key": "Authorization",
+						"value": "Basic {{apiKey}}",
+						"type": "text",
+						"disabled": true
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"TrackID\" : \"ZP60ULDM\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "https://shipit-wbm-de01.gls-group.eu:8443/backend/rs/tracking/parceldetails",
+					"protocol": "https",
+					"host": [
+						"shipit-wbm-de01",
+						"gls-group",
+						"eu"
+					],
+					"port": "8443",
+					"path": [
+						"backend",
+						"rs",
+						"tracking",
+						"parceldetails"
+					]
+				}
+			},
+			"response": []
+		}
+	]
+}

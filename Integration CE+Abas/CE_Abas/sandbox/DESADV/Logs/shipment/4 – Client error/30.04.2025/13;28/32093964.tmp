@@ -1,0 +1,25 @@
+< POST /api/v2/shipments?apikey=01095614b595aaaee1d0c79f9c3c104f318eca34 HTTP/1.1
+< Host: vcm.channelengine.net
+< User-Agent: python-requests/2.20.0
+< Accept-Encoding: gzip, deflate
+< Accept: */*
+< Connection: keep-alive
+< Content-Length: 486
+< Content-Type: application/json
+< 
+< {"MerchantShipmentNo": "32093964", "MerchantOrderNo": "O-27639", "Lines": [{"MerchantProductNo": "912476", "ExtraData": {"additionalProp1": null, "additionalProp2": null, "additionalProp3": null}, "Quantity": 1}], "ExtraData": {"additionalProp3": "(403)72431523+67000000"}, "TrackTraceNo": "CC257378736DE", "TrackTraceUrl": null, "ReturnTrackTraceNo": null, "Method": "DHL", "ShippedFromCountryCode": "DE", "ShippedFromStockLocationId": null, "ShipmentDate": "2025-04-30T12:00:00.168Z"}
+
+> HTTP/1.1 400 Bad Request
+> Date: Wed, 30 Apr 2025 11:28:39 GMT
+> Content-Type: application/json; charset=utf-8
+> Content-Length: 195
+> Connection: keep-alive
+> Strict-Transport-Security: max-age=62208000; includeSubDomains
+> X-Rate-Limit-Limit: 1m
+> X-Rate-Limit-Remaining: 668
+> X-Rate-Limit-Reset: 2025-04-30T11:29:01.8732296Z
+> X-Content-Type-Options: nosniff
+> x-azure-ref: 20250430T112839Z-177f9969f75z6d5zhC1FRAsrwn0000000sug00000000hn7b
+> X-Cache: CONFIG_NOCACHE
+> 
+{"StatusCode":400,"RequestId":"0HNC70VFSVT9H:00000001","LogId":null,"Success":false,"Message":"Shipped quantity cannot exceed open order line quantity","ExceptionType":null,"ValidationErrors":{}}

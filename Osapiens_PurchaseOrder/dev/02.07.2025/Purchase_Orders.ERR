@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/mnt1/abas/erptradecon/win/owsync/OSAPIENS/PO/purchase_order.py", line 124, in <module>
+    positions, orderList = read_csv(pulls[z])
+  File "/mnt1/abas/erptradecon/win/owsync/OSAPIENS/PO/purchase_order.py", line 59, in read_csv
+    for row in csvreader:
+  File "/usr/lib64/python3.6/encodings/cp1254.py", line 23, in decode
+    return codecs.charmap_decode(input,self.errors,decoding_table)[0]
+UnicodeDecodeError: 'charmap' codec can't decode byte 0x81 in position 613: character maps to <undefined>

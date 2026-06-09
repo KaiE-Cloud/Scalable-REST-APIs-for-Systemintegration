@@ -1,0 +1,8 @@
+host = https://api-eu.dhl.com/track/shipments?trackingNumber=XXXXXXXXXXXXX
+key = 2UJe4Uv1rbUhCGCfBbfyK4vGNZUoIrWW
+
+
+HEADERS
+
+DHL-API-Key: apikey
+Accept: application/json

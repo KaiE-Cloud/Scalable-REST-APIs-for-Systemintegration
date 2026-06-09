@@ -1,0 +1,30 @@
+< GET /track/shipments?trackingNumber=11768184400 HTTP/1.1
+< Host: api-eu.dhl.com
+< User-Agent: python-requests/2.32.4
+< Accept-Encoding: gzip, deflate
+< Accept: application/json
+< Connection: keep-alive
+< DHL-API-Key: 2UJe4Uv1rbUhCGCfBbfyK4vGNZUoIrWW
+< 
+
+> HTTP/1.1 500 Internal Server Error
+> Date: Tue, 08 Jul 2025 07:28:07 GMT
+> Content-Type: application/problem+json
+> Content-Length: 151
+> Connection: keep-alive
+> correlation-id: e9eb81cf-91ae-422e-946a-5bc0c421c67a
+> content-language: en
+> Access-Control-Allow-Origin: https://developer.dhl.com
+> Vary: Origin
+> Access-Control-Allow-Methods: GET,OPTIONS
+> Access-Control-Max-Age: 3628800
+> Access-Control-Allow-Headers: Accept-Encoding,Accept-Language,Accept,Authorization,Cache-Control,Content-Language,Content-Length,Content-Type,Correlation-Id,DHL-API-Key,Expires,Host,Last-Modified,Origin,Pragma,Referer,User-Agent,X-Forwarded-For,X-Forwarded-Port,X-Forwarded-Proto,X-Requested-With
+> Access-Control-Expose-Headers: Cache-Control,Content-Encoding,Content-Language,Content-Length,Content-Type,Correlation-Id,Expires,Last-Modified,Pragma,Referrer-Policy,Strict-Transport-Security,Vary,X-Content-Type-Options,X-DNS-Prefetch-Control,X-Frame-Options,X-XSS-Protection
+> Strict-Transport-Security: max-age=63113904; includeSubDomains; preload
+> Expires: Sun, 19 Nov 1978 05:00:00 GMT
+> Cache-Control: must-revalidate, no-cache, private
+> X-XSS-Protection: 1; mode=block
+> Content-Security-Policy: default-src 'self'; script-src 'self'
+> X-Content-Type-Options: nosniff
+> 
+{"status":500,"title":"Internal Server Error","detail":"The server encountered an unexpected condition that prevented it from fulfilling the request."}

@@ -1,0 +1,21 @@
+< POST /data/integration/vcm-morgenthaler/supplier-os-client/api_v1_purchaseorders HTTP/1.1
+< Host: preprod.osapiens.cloud
+< User-Agent: python-requests/2.32.4
+< Accept-Encoding: gzip, deflate
+< Accept: */*
+< Connection: keep-alive
+< Authorization: Basic b24uYXBpLXNwWHoyTjJmOlF0QU1ZTEZrd0xhNg==
+< Content-Length: 1534
+< Content-Type: application/json
+< 
+< [{"purchaseOrderId": "20000929", "purchaseOrderDate": "2025-06-24", "supplierBusinessPartnerId": "70522", "itemList": [{"itemKey": "1", "productId": "921316", "itemDescription": "2-fach Schrank Malivo Schiebet\u0081r", "itemQuantity": 50, "itemUnitCode": "PC"}, {"itemKey": "2", "productId": "921317", "itemDescription": "2-fach Schrank Malivo Schiebet\u0081r", "itemQuantity": 50, "itemUnitCode": "PC"}, {"itemKey": "3", "productId": "921318", "itemDescription": "3-fach Schrank Malivo Schiebet\u0081r", "itemQuantity": 50, "itemUnitCode": "PC"}, {"itemKey": "4", "productId": "921319", "itemDescription": "3-fach Schrank Malivo Schiebet\u0081r", "itemQuantity": 50, "itemUnitCode": "PC"}, {"itemKey": "5", "productId": "921320", "itemDescription": "5-fach Schrank Malivo Schiebet\u0081r", "itemQuantity": 50, "itemUnitCode": "PC"}, {"itemKey": "6", "productId": "921321", "itemDescription": "5-fach Schrank Malivo Schiebet\u0081r", "itemQuantity": 50, "itemUnitCode": "PC"}, {"itemKey": "7", "productId": "921322", "itemDescription": "5-fach Schrank Malivo Schiebet\u0081r", "itemQuantity": 50, "itemUnitCode": "PC"}, {"itemKey": "8", "productId": "921323", "itemDescription": "5-fach Schrank Malivo Schiebet\u0081r", "itemQuantity": 50, "itemUnitCode": "PC"}, {"itemKey": "9", "productId": "919959", "itemDescription": "Wandvitrine Flokas L Schwarz", "itemQuantity": 75, "itemUnitCode": "PC"}, {"itemKey": "10", "productId": "919894", "itemDescription": "Nachttisch Flokas S Wei\u00e1", "itemQuantity": 75, "itemUnitCode": "PC"}]}]
+
+> HTTP/1.1 200 
+> content-encoding: gzip
+> access-control-allow-origin: *
+> content-type: application/json;charset=UTF-8
+> transfer-encoding: chunked
+> date: Mon, 07 Jul 2025 06:20:07 GMT
+> x-ts-server-id: data-osapiens-demo-L10-1
+> 
+[{"referenceId":"20000929","requestItemIndex":0,"statusCode":"error","errorCode":104,"operationResult":null,"message":"Business partner vcm-morgenthaler~70522 does not exist."}]

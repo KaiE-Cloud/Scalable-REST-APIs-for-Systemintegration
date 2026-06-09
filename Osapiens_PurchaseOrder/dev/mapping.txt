@@ -1,0 +1,8 @@
+Spalte A – purchaseOrderId
+Spalte B – purchaseOrderDate
+Spalte C – supplierBusinessPartnerId
+Spalte D – itemKey
+Spalte E – productId
+Spalte F – itemDescription
+Spalte G – itemQuantity
+Spalte H – itemUnitCode – Konstante ist immer PC

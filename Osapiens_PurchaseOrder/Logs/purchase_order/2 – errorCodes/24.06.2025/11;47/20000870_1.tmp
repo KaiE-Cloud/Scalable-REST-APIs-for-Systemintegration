@@ -1,0 +1,21 @@
+< POST /data/integration/vcm-morgenthaler/supplier-os-client/api_v1_purchaseorders HTTP/1.1
+< Host: preprod.osapiens.cloud
+< User-Agent: python-requests/2.32.3
+< Accept-Encoding: gzip, deflate
+< Accept: */*
+< Connection: keep-alive
+< Authorization: Basic b24uYXBpLXNwWHoyTjJmOlF0QU1ZTEZrd0xhNg==
+< Content-Length: 813
+< Content-Type: application/json
+< 
+< [{"purchaseOrderId": "20000870", "purchaseOrderDate": "2025-03-10", "supplierBusinessPartnerId": "70275", "itemList": [{"itemKey": "6", "productId": "920585", "itemDescription": "2er Stapelstuhl Sonlas Anthrazit", "itemQuantity": 200, "itemUnitCode": "PC"}, {"itemKey": "7", "productId": "920586", "itemDescription": "4er Stapelstuhl Sonlas Anthrazit", "itemQuantity": 200, "itemUnitCode": "PC"}, {"itemKey": "8", "productId": "920587", "itemDescription": "6er Stapelstuhl Sonlas Anthrazit", "itemQuantity": 400, "itemUnitCode": "PC"}, {"itemKey": "9", "productId": "920588", "itemDescription": "Runder Tisch L Sonlas Anthrazit", "itemQuantity": 90, "itemUnitCode": "PC"}, {"itemKey": "10", "productId": "920589", "itemDescription": "Runder Tisch XL Sonlas Anthrazit", "itemQuantity": 70, "itemUnitCode": "PC"}]}]
+
+> HTTP/1.1 200 
+> content-encoding: gzip
+> access-control-allow-origin: *
+> content-type: application/json;charset=UTF-8
+> transfer-encoding: chunked
+> date: Tue, 24 Jun 2025 09:47:41 GMT
+> x-ts-server-id: data-osapiens-demo-L309-5
+> 
+[{"referenceId":"20000870","requestItemIndex":0,"statusCode":"error","errorCode":104,"operationResult":null,"message":"Business partner vcm-morgenthaler~70275 does not exist."}]

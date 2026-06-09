@@ -1,0 +1,25 @@
+< POST /api/v2/shipments?apikey=01095614b595aaaee1d0c79f9c3c104f318eca34 HTTP/1.1
+< Host: vcm.channelengine.net
+< User-Agent: python-requests/2.20.0
+< Accept-Encoding: gzip, deflate
+< Accept: */*
+< Connection: keep-alive
+< Content-Length: 485
+< Content-Type: application/json
+< 
+< {"MerchantShipmentNo": "32093290", "MerchantOrderNo": "O-20000", "Lines": [{"MerchantProductNo": "00907", "ExtraData": {"additionalProp1": null, "additionalProp2": null, "additionalProp3": null}, "Quantity": 1}], "ExtraData": {"additionalProp3": "(403)20325001+67000000"}, "TrackTraceNo": "CB106793155DE", "TrackTraceUrl": null, "ReturnTrackTraceNo": null, "Method": "DHL", "ShippedFromCountryCode": "DE", "ShippedFromStockLocationId": null, "ShipmentDate": "2025-04-29T12:00:00.168Z"}
+
+> HTTP/1.1 404 Not Found
+> Date: Tue, 29 Apr 2025 11:28:41 GMT
+> Content-Type: application/json; charset=utf-8
+> Content-Length: 195
+> Connection: keep-alive
+> Strict-Transport-Security: max-age=62208000; includeSubDomains
+> X-Rate-Limit-Limit: 1m
+> X-Rate-Limit-Remaining: 670
+> X-Rate-Limit-Reset: 2025-04-29T11:29:01.7789340Z
+> X-Content-Type-Options: nosniff
+> x-azure-ref: 20250429T112841Z-1756f49cc782r5jzhC1DUShwdn0000000q1000000000g5zg
+> X-Cache: CONFIG_NOCACHE
+> 
+{"StatusCode":404,"RequestId":null,"LogId":null,"Success":false,"Message":"A product with merchant reference 00907 could not be found in order O-20000","ExceptionType":null,"ValidationErrors":{}}

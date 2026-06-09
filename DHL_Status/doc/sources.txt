@@ -1,0 +1,14 @@
+
+
+Login Credentials
+username = KAI_VCM
+password = $qMh4Pn4eRy%kYV
+
+
+USER PROFILE 		    = https://developer.dhl.com/user/181360
+
+API Documentation
+Shipment Tracking - Unified = https://developer.dhl.com/api-reference/shipment-tracking#get-started-section/
+
+API Credentials (Key/Secret)
+DHL_requestStatus App 	    = https://developer.dhl.com/user/181360/apps/dhl_requeststatus

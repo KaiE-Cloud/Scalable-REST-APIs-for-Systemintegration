@@ -1,0 +1,31 @@
+Markdown – Integration ABAS ↔ ChannelEngine
+
+├── 1. Analyse und Anforderung
+│   ├── 1.1 Kick-Off-Meeting durchführen
+│   ├── 1.2 Ist-Analyse durchführen
+│   ├── 1.3 Risikoanalyse
+│   ├── 1.4 Sollkonzept erstellen
+│   └── 1.5 Erstellung und Abnahme des Pflichtenhefts
+├── 2. Projektplanung und Entwurf
+│   ├── 2.1 Auswahl Vorgehensmodell
+│   ├── 2.2 Definition Arbeitspakete als Markdown
+│   ├── 2.3 Work Breakdown Structure
+│   ├── 2.4 Erstellung GANTT-Diagramm
+│   ├── 2.5 Ressourcen- und Kostenplan
+│   ├── 2.6 Erstellung QM-Plan
+│   └── 2.7 Erstellung Testfall-Katalog
+├── 3. Entwicklung und Implementierung
+│   ├── 3.1 GET/POST Requests neuer Orders und Acknowledgement
+│   ├── 3.2 Mapping und Import der Flussdaten in das ERP-System
+│   ├── 3.3 Feedback zur Versandinformation und Sendungsverfolgung
+│   ├── 3.4 Exception- und Error Handling
+│   ├── 3.5 Protokollierung
+│   ├── 3.6 Aufruf und Steuerung
+│   ├── 3.7 Verschlüsselung
+│   └── 3.8 Code-Review und Fehlerbehebung
+├── 4. Abschluss
+│   ├── 4.1 Erstellen QM-Bericht
+│   ├── 4.2 Durchführung Soll-Ist-Vergleich
+│   └── 4.3 Projektabnahme
+└── 5. Anhang
+    └── 5.1 Softwaredokumentation

@@ -1,0 +1,18 @@
+
+
+Das Skript ist nicht als .exe gewrapped, ein Modul war bislang inkompatibel.
+Zum Ausführen (gantt.py) ist eine Entwicklungsumgebung und Python Installation mit folgender Bibliothek notwendig:
+
+- plotly
+
+
+Die Struktur der Arbeitspakete wie im Dummy (task_list.txt):
+
+Gliederung Titel (Zeiteinschätzung in h)
+
+Beispiel:
+1.1 Kick-Off-Meeting durchführen, 2h (2h)
+
+
+Diese Textdatei nach belieben (solange die Vorgabe eingehalten wird) editieren.
+

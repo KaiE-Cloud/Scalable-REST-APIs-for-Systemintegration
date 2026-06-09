@@ -1,0 +1,15 @@
+The abas REST API currently supports HTTP Basic Authentication and OAuth 2.0. Once a resource that belongs to a specific abas Essentials client is requested, the server asks for user credentials. User credentials are currently managed by abas Essentials’s password definitions, and access control (e.g., authorization) is based on abas Essentials’s permissions and priorities. For OAuth 2.0 support, abas Essentials must be configured accordingly.
+
+Basic Authentication
+For abas Essentials passwords without a user name, use "abas" as the user in the Authorization header.
+
+OAuth 2.0
+From abas ERP 20, the abas REST API supports the OAuth2 protocol.
+
+From abas ERP 20, Auth0 authentication with OAuth 2.0 protocol is already preconfigured in abas Essentials. From this version, the modules which enable authentication via the OAuth2 protocol out of the box, such as Keycloak, JWT Auth UserInfo, etc., are supplied.
+abas REST API authentication with OAuth2 supports the following two methods:
+
+Client Credentials Flow
+The method is used for machine-to-machine (M2M) applications, back-end services, and daemons. In this scenario, the M2M applications use the Client Credentials Flow, in which they pass along their client ID and client secret to authenticate themselves and to receive a token.
+
+https://oauth.net/2/

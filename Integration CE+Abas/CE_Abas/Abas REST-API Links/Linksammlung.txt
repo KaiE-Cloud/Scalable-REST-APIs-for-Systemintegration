@@ -1,0 +1,10 @@
+Abas REST API Links
+
+https://91.112.198.60/mw/apidoc/html5/api-guide.html#_envelope
+https://91.112.198.60/mw/swagger-ui/index.html
+
+_GitHub
+https://github.com/abassoftware/abas-rest-api-demo-clients
+
+_Database Objects
+https://91.112.198.60/mw/apidoc/html5/api-guide.html#erp-data

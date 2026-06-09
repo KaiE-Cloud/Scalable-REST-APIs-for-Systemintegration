@@ -1,0 +1,21 @@
+< POST /data/integration/vcm-morgenthaler/supplier-os-client/api_v1_purchaseorders HTTP/1.1
+< Host: preprod.osapiens.cloud
+< User-Agent: python-requests/2.32.4
+< Accept-Encoding: gzip, deflate
+< Accept: */*
+< Connection: keep-alive
+< Authorization: Basic b24uYXBpLXNwWHoyTjJmOlF0QU1ZTEZrd0xhNg==
+< Content-Length: 1841
+< Content-Type: application/json
+< 
+< [{"purchaseOrderId": "20000930", "purchaseOrderDate": "2025-06-24", "supplierBusinessPartnerId": "70522", "itemList": [{"itemKey": "1", "productId": "921308", "itemDescription": "2-fach Schrank Malivo Dreht\u0081ren", "itemQuantity": 65, "itemUnitCode": "PC"}, {"itemKey": "2", "productId": "921309", "itemDescription": "2-fach Schrank Malivo Dreht\u0081ren", "itemQuantity": 65, "itemUnitCode": "PC"}, {"itemKey": "3", "productId": "921310", "itemDescription": "3-fach Schrank Malivo Dreht\u0081ren", "itemQuantity": 70, "itemUnitCode": "PC"}, {"itemKey": "4", "productId": "921311", "itemDescription": "3-fach Schrank Malivo Dreht\u0081ren", "itemQuantity": 70, "itemUnitCode": "PC"}, {"itemKey": "5", "productId": "921312", "itemDescription": "5-fach Schrank Malivo Dreht\u0081ren", "itemQuantity": 70, "itemUnitCode": "PC"}, {"itemKey": "6", "productId": "921313", "itemDescription": "5-fach Schrank Malivo Dreht\u0081ren", "itemQuantity": 70, "itemUnitCode": "PC"}, {"itemKey": "7", "productId": "921314", "itemDescription": "5-fach Schrank Malivo Dreht\u0081ren", "itemQuantity": 70, "itemUnitCode": "PC"}, {"itemKey": "8", "productId": "921315", "itemDescription": "5-fach Schrank Malivo Dreht\u0081ren", "itemQuantity": 70, "itemUnitCode": "PC"}, {"itemKey": "9", "productId": "921324", "itemDescription": "2er Set Fachb\u0094den Malivo Wei\u00e1/An", "itemQuantity": 50, "itemUnitCode": "PC"}, {"itemKey": "10", "productId": "921325", "itemDescription": "2er Set Fachb\u0094den Malivo Anthraz", "itemQuantity": 50, "itemUnitCode": "PC"}, {"itemKey": "11", "productId": "921326", "itemDescription": "4er Set Fachb\u0094den Malivo Wei\u00e1/An", "itemQuantity": 50, "itemUnitCode": "PC"}, {"itemKey": "12", "productId": "921327", "itemDescription": "4er Set Fachb\u0094den Malivo Anthraz", "itemQuantity": 50, "itemUnitCode": "PC"}]}]
+
+> HTTP/1.1 200 
+> content-encoding: gzip
+> access-control-allow-origin: *
+> content-type: application/json;charset=UTF-8
+> transfer-encoding: chunked
+> date: Mon, 07 Jul 2025 05:39:40 GMT
+> x-ts-server-id: data-osapiens-demo-L12-1
+> 
+[{"referenceId":"20000930","requestItemIndex":0,"statusCode":"error","errorCode":104,"operationResult":null,"message":"Business partner vcm-morgenthaler~70522 does not exist."}]

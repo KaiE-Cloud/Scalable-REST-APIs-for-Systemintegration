@@ -1,0 +1,53 @@
+[
+  {
+    "purchaseOrderId": "275641201",
+    "purchaseOrderDate": "2022-06-24",
+    "domain": "DOMAIN1",
+    "plannedDeliveryDate": "2022-07-21",
+    "purchaseOrderStatusCode": 20,
+    "supplierBusinessPartnerId": "0500124110",
+    "purchaseOrderTypeCode": "ZPO1",
+    "purchaseOrderTypeDescription": "Standard Order",
+    "totalNetAmount": 1000,
+    "totalTaxAmount": 190,
+    "currencyCode": "EUR",
+    "shippingConditionsCode": "Z5E",
+    "shippingConditionsDescription": "5 days express",
+    "incotermsCode": "CPT",
+    "incotermsDescription": "Carriage paid to",
+    "incotermsAddition": "Mannheim",
+    "paymentTermsCode": "Z30",
+    "paymentTermsDescription": "30 days due net",
+    "itemList": [
+      {
+	"itemKey": "10",
+	"itemStatusCode": 20,
+	"productId": "10020301",
+	"supplierProductId": "9008007001",
+	"itemDescription": "Coffee unprocessed, 100% arabica",
+	"itemQuantity": 100,
+	"itemUnitCode": "PC",
+	"orderQuantity": 2,
+	"orderUnitCode": "PAL",
+	"returnIndicator": false,
+	"unitNetAmount": 10,
+	"unitTaxAmount": 1.9,
+	"itemNetAmount": 1000,
+	"itemTaxAmount": 190,
+	"itemWeight": 250,
+	"itemWeightUnitCode": "kg",
+	"itemVolume": 8,
+	"itemVolumeUnitCode": "m3",
+	"eudrProductCategories": [
+	  "10",
+	  "20"
+	],
+	"ownEntityBusinessPartnerId": "PLANT1",
+	"scientificProducts": [
+	  "ACCM",
+	  "ACPL"
+	]
+      }
+    ]
+  }
+]

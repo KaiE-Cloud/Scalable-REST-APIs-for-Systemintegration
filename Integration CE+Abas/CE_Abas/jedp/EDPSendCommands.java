@@ -1,0 +1,44 @@
+package de.abas.ceks.jedp;
+
+interface EDPSendCommands {
+   String cmdCHM = "CHM";
+   String cmdLGN = "LGN";
+   String cmdEND = "END";
+   String cmdGTN = "GTN";
+   String cmdGFN = "GFN";
+   String cmdGKN = "GKN";
+   String cmdEXQ = "EXQ";
+   String cmdRDP = "RDP";
+   String cmdGNR = "GNR";
+   String cmdBRQ = "BRQ";
+   String cmdSET = "SET";
+   String cmdSHO = "SHO";
+   String cmdXSH = "XSH";
+   String cmdGMT = "GMT";
+   String cmdGTS = "GTS";
+   String cmdGDN = "GDN";
+   String cmdGGN = "GGN";
+   String cmdGAZ = "GAZ";
+   String cmdGIS = "GIS";
+   String cmdGRI = "GRI";
+   String cmdTFV = "TFV";
+   String cmdEDI = "EDI";
+   String cmdNEW = "NEW";
+   String cmdUPD = "UPD";
+   String cmdDEL = "DEL";
+   String cmdVIE = "VIE";
+   String cmdSUB = "SUB";
+   String cmdCOM = "COM";
+   String cmdCAN = "CAN";
+   String cmdSAV = "SAV";
+   String cmdSFV = "SFV";
+   String cmdSFT = "SFT";
+   String cmdGFV = "GFV";
+   String cmdGFT = "GFT";
+   String cmdRFV = "RFV";
+   String cmdRIN = "RIN";
+   String cmdRDL = "RDL";
+   String cmdRMV = "RMV";
+   String cmdTA = "TA";
+   String cmdLCK = "LCK";
+}

@@ -1,0 +1,22 @@
+Username: vcm
+Password: RzlsS1ntagpUfP6PlAha
+
+sftp://ce.vcm.clients.euphoria.group/channelengine/Productdatentestfeed.csv
+
+sftp://ce.vcm.clients.euphoria.group/channelengine/STOCKNPRICES.CSV
+
+sftp://ce.vcm.clients.euphoria.group/channelengine/TRANS.NL.csv
+
+sftp://ce.vcm.clients.euphoria.group/channelengine/TRANS.FR.csv
+
+sftp://ce.vcm.clients.euphoria.group/channelengine/TRANS.Polen.csv
+
+sftp://ce.vcm.clients.euphoria.group/channelengine/cluster.frz.nl.csv
+
+sftp://ce.vcm.clients.euphoria.group/channelengine/TRANS.EN.csv
+	
+sftp://ce.vcm.clients.euphoria.group/channelengine/TRANS.IT.csv
+
+sftp://ce.vcm.clients.euphoria.group/channelengine/LogClass.csv
+
+sftp://ce.vcm.clients.euphoria.group/channelengine/TRANS.PT.csv
